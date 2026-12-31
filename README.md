@@ -29,9 +29,8 @@ I'm currently building **AI agents that do real work**: multi-agent code review,
 ## Featured Projects
 
 1. **[github-code-review-agent](https://github.com/SantiagoBedoya/github-code-review-agent)** — Multi-agent AI code review bot for GitHub Pull Requests (Python/FastAPI + n8n), optimized with a contextual multi-armed bandit.
-2. **[ai-agents-lab](https://github.com/SantiagoBedoya/ai-agents-lab)** — Hands-on monorepo building one real-world AI agent project per framework, with tests and a small evaluation set for each.
-3. **[gym-bot-telegram](https://github.com/SantiagoBedoya/gym-bot-telegram)** — AI-powered personal training assistant Telegram bot in Go, with an agentic tool-calling loop over PostgreSQL.
-4. **[conveyor-automation](https://github.com/SantiagoBedoya/conveyor-automation)** — IoT monitoring and control system for a conveyor belt: Go API, WebSockets, real-time dashboard, and PostgreSQL.
+2. **[gym-bot-telegram](https://github.com/SantiagoBedoya/gym-bot-telegram)** — AI-powered personal training assistant Telegram bot in Go, with an agentic tool-calling loop over PostgreSQL.
+3. **[conveyor-automation](https://github.com/SantiagoBedoya/conveyor-automation)** — IoT monitoring and control system for a conveyor belt: Go API, WebSockets, real-time dashboard, and PostgreSQL.
 
 ## Other Projects
 
